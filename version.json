@@ -1,8 +1,8 @@
 {
   "version": "1.2.1",
   "versionCode": 21,
-  "downloadUrl": "https://github.com/imadalloune/condor-qc-updates/releases/download/v1.2.1/app-debug.apk",
-  "windowsDownloadUrl": "https://github.com/imadalloune/condor-qc-updates/releases/download/v1.2.1/QCreport-app-win32-x64.zip",
+  "downloadUrl": "https://github.com/imadalloune/condor-qc-updates/releases/download/V1.2.1/app-debug.apk",
+  "windowsDownloadUrl": "https://github.com/imadalloune/condor-qc-updates/releases/download/V1.2.1/QCreport-app-win32-x64.zip",
   "changelog": "• معايير أمان ISO 27001 وتشفير كلمات المرور\n• تسريع الإقلاع وتخفيض حجم الحزمة بنسبة 45%\n• دمج متزامن ذكي لبيانات RMA و PQC",
   "mandatory": false,
   "releaseDate": "2026-11-27"
