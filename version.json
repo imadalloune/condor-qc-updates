@@ -1,10 +1,10 @@
 {
     "version": "1.2.4",
-    "versionCode": 13,
+    "versionCode": 24,
     "downloadUrl": "https://github.com/imadalloune/condor-qc-updates/releases/download/v1.2.4/app-debug.apk",
     "windowsDownloadUrl": "https://github.com/imadalloune/condor-qc-updates/releases/download/v1.2.4/QCreport-app-win32-x64.zip",
-    "changelog": "✨ Version 1.2.4\n- ❄️ Nouveau module RMA H&X (PQC HEAT EXCHANGE : Condenser & Evaporator + 3D Explorer)\n- 🏭 Nouveau module RMA Line Assembly & Dashboard GLOBAL RMA (PPTX/Excel)\n- 📊 Exportation Excel/PPTX renommée (Rapport_Qualite_T&P / Rapport_Qualite_HX)\n- 🛡️ Permissions granulaires RMA_HX / RMA_HX_VIEW",
+    "changelog": "✨ Version 1.2.4\n- 🔒 Fix suppression cloud (les données supprimées ne réapparaissent plus)\n- 🔐 Permissions granulaires Stat & Quality Lab (Vue / Modifier) par section (OQC, IQC, PQC)\n- ❄️ RMA H&X, RMA Line Assembly, GLOBAL RMA & 3D Explorer amélioré\n- 📊 Exportation Excel/PPTX renommée (Rapport_Qualite_T&P / Rapport_Qualite_HX)",
     "mandatory": false,
-    "releaseDate": "2026-12-05",
+    "releaseDate": "2026-12-08",
     "minVersion": "1.0.0"
 }
